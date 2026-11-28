@@ -2,7 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { RequestId } from "@modelcontextprotocol/sdk/types.js";
 
 export const DELETE_CONFIRMATION_DESCRIPTION =
-  " Requires explicit user confirmation through MCP form elicitation. Deletion is blocked if confirmation is unavailable, unless the server operator has enabled unconfirmed deletions.";
+  " Requires MCP form confirmation. Declined, cancelled, or failed prompts block deletion. An operator override permits deletion only when the client cannot confirm.";
 
 export const DELETE_ANNOTATIONS = { destructiveHint: true, readOnlyHint: false };
 

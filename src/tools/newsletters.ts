@@ -3,6 +3,7 @@ import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { ghostApiClient } from "../ghostApi";
 import { confirmDelete, DELETE_CONFIRMATION_DESCRIPTION, DELETE_ANNOTATIONS } from "./confirmDelete";
+import { BROWSE_PAGINATION_DESCRIPTION } from "./descriptions";
 
 // Parameter schemas as ZodRawShape (object literals)
 const browseParams = {
@@ -61,7 +62,7 @@ export function registerNewsletterTools(server: McpServer) {
   // Browse newsletters
   server.tool(
     "newsletters_browse",
-    "List Ghost newsletters with optional filtering, pagination, and ordering. Returns an array of newsletter objects (empty array if none match), each including id, name, and status. Use this to find a newsletter's ID before editing it or subscribing a member to it, e.g. limit: 10.",
+    "List Ghost newsletters with optional filtering, pagination, and ordering. Returns an array of newsletter objects (empty array if none match), each including id, name, and status. Use this to find a newsletter's ID before editing it or subscribing a member to it, e.g. limit: 10." + BROWSE_PAGINATION_DESCRIPTION,
     browseParams,
     async (args, _extra) => {
       const newsletters = await ghostApiClient.newsletters.browse(args);
@@ -133,7 +134,7 @@ export function registerNewsletterTools(server: McpServer) {
   // Delete newsletter
   server.tool(
     "newsletters_delete",
-    "Permanently delete a Ghost newsletter by ID. Returns a plain-text confirmation message; this action cannot be undone and unsubscribes all members from it. Use this only after confirming the correct newsletter via newsletters_browse or newsletters_read, e.g. id: \"64f1a2b3c4d5e6f7a8b9c0d1\"." + DELETE_CONFIRMATION_DESCRIPTION,
+    "Permanently delete a newsletter by ID, unsubscribing all members. Verify it via newsletters_browse or newsletters_read, e.g. id: \"64f1a2b3c4d5e6f7a8b9c0d1\". Returns a text confirmation." + DELETE_CONFIRMATION_DESCRIPTION,
     deleteParams,
     DELETE_ANNOTATIONS,
     async (args, _extra) => {

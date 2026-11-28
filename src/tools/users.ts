@@ -3,6 +3,7 @@ import { z } from "zod";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { ghostApiClient } from "../ghostApi";
 import { confirmDelete, DELETE_CONFIRMATION_DESCRIPTION, DELETE_ANNOTATIONS } from "./confirmDelete";
+import { BROWSE_PAGINATION_DESCRIPTION } from "./descriptions";
 
 // Parameter schemas as ZodRawShape (object literals)
 const browseParams = {
@@ -36,7 +37,7 @@ export function registerUserTools(server: McpServer) {
   // Browse users
   server.tool(
     "users_browse",
-    "List Ghost staff users with optional filtering, pagination, and ordering. Returns an array of user objects (empty array if none match), each including id, name, email, and roles. Use this to find a staff user before reading or editing their profile, e.g. limit: 20.",
+    "List Ghost staff users with optional filtering, pagination, and ordering. Returns an array of user objects (empty array if none match), each including id, name, email, and roles. Use this to find a staff user before reading or editing their profile, e.g. limit: 20." + BROWSE_PAGINATION_DESCRIPTION,
     browseParams,
     async (args, _extra) => {
       const users = await ghostApiClient.users.browse(args);
@@ -90,7 +91,7 @@ export function registerUserTools(server: McpServer) {
   // Delete user
   server.tool(
     "users_delete",
-    "Permanently delete a Ghost staff user by ID. Returns a plain-text confirmation message; this action cannot be undone and revokes the user's admin access. Use this only after confirming the correct user via users_browse or users_read, e.g. id: \"64f1a2b3c4d5e6f7a8b9c0d1\"." + DELETE_CONFIRMATION_DESCRIPTION,
+    "Permanently delete a staff user by ID, revoking admin access. Verify the user via users_browse or users_read, e.g. id: \"64f1a2b3c4d5e6f7a8b9c0d1\". Returns a text confirmation." + DELETE_CONFIRMATION_DESCRIPTION,
     deleteParams,
     DELETE_ANNOTATIONS,
     async (args, _extra) => {
