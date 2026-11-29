@@ -14,6 +14,16 @@ npm install
 npm run build
 ```
 
+### Rebuild the local Docker server
+
+Configure `GHOST_API_URL` and any required networks in [`docker-compose.local.yml`](docker-compose.local.yml) for your Ghost installation. Then rebuild and restart the server after changing the source:
+
+```bash
+docker compose -f docker-compose.local.yml up -d --build
+```
+
+The Dockerfile installs dependencies and runs `npm run build` inside the image, so a separate host build is not required for Docker. Restarting the container invalidates existing MCP sessions; reconnect the server in your MCP client afterward. For HTTP mode, configure the Ghost Admin API key in the client's headers as described in the [README](README.md#configure-http-mcp-clients).
+
 ### Copilot MCP guidance
 
 This repository includes workspace-scoped Copilot customizations derived from the MCP specification, Microsoft MCP security guidance, and supporting community best-practice guides:
@@ -44,7 +54,10 @@ This repo can be scored against Microsoft's [MCP server evaluation guidance](htt
 2. Start the server locally with any placeholder Ghost credentials — the evaluator only calls `tools/list` and never invokes a tool, so no real Ghost site is contacted:
 
    ```bash
-   GHOST_API_URL="https://example.ghost.io" GHOST_ADMIN_API_KEY="dummy:dummy" MCP_TRANSPORT=http MCP_PORT=3000 node build/server.js
+   GHOST_API_URL="https://example.ghost.io" GHOST_ADMIN_API_KEY="dummy:dummy"
+   MCP_TRANSPORT=http
+   MCP_PORT=3000
+   node build/server.js
    ```
 
 3. Run the evaluation against the local endpoint. The CLI derives the artifact name from the URL host and port; for `http://localhost:3000/`, it uses `localhost-3000`. There is no `--server-name` option. The npm aliases below use this endpoint by default; set `MCP_EVAL_URL` to override it.
