@@ -299,6 +299,10 @@ This MCP server exposes a comprehensive set of tools for managing your Ghost CMS
 - **Edit Page**: Update an existing static page by ID.
 - **Delete Page**: Remove a static page by ID.
 
+### Images
+- **Upload Image** (`images_upload`): Upload one image to Ghost from base64-encoded bytes and receive its URL. Provide a filename and matching MIME type; the decoded image must be at most 700 KiB. JPEG, PNG, GIF, WebP, and SVG are supported; ICO is supported only for `purpose: "icon"`. Ghost requires profile images and icons to be square.
+- Use the returned URL in a post or page's `feature_image` or HTML content. Uploads do not accept local server paths or remote URLs. The default 1 MiB HTTP request limit accommodates the 700 KiB image limit; a lower `MCP_MAX_BODY_BYTES` may reject uploads sooner.
+
 ### Members
 - **Browse Members**: List members with filters and pagination.
 - **Read Member**: Retrieve a member by ID or email.
@@ -355,6 +359,8 @@ This MCP server exposes a comprehensive set of tools for managing your Ghost CMS
 - **Delete Webhook**: Remove a webhook.
 
 > Each tool is accessible via the MCP protocol and can be invoked from compatible clients. For detailed parameter schemas and usage, see the source code in `src/tools/`.
+
+The [documented Ghost integration endpoints](https://docs.ghost.org/admin-api#endpoints) not yet exposed by this server include post/page copy, member custom-field definitions, labels, theme upload/activation, and site read. The current Ghost JavaScript SDK also does not expose tiers, offers, invites, or roles, so the corresponding registered tools cannot complete their operations.
 
 ## Error Handling
 
