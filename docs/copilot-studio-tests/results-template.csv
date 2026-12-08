@@ -1,0 +1,1 @@
+suite,case_id,repetition,variant,outcome,wall_seconds,approval_seconds,input_tokens,output_tokens,cache_tokens,mcp_calls,mcp_errors,unexpected_writes,trace_reference,notes

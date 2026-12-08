@@ -1,5 +1,13 @@
 # Classic MCP versus Docker-hosted Code Mode
 
+## Copilot Studio : baseline classique à importer
+
+Les [jeux de tests Copilot Studio](docs/copilot-studio-tests/README.md) fournissent
+20 lectures indépendantes et 48 scénarios LAB, avec prompts CSV prêts à importer,
+réponses attendues et règles de collecte. Ils sont **non exécutés**.
+Les futurs résultats Studio doivent rester séparés des mesures CLI/VS Code,
+HTTP et synthétiques ci-dessous.
+
 ## Copilot agent benchmark: test-by-test results
 
 This is the requested test matrix for **real Copilot CLI or VS Code sessions**.
