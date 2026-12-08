@@ -1,0 +1,2287 @@
+{
+  "startedAt": "2026-12-07T22:52:14.487Z",
+  "mode": "classic",
+  "endpoint": "http://0.0.0.0:3000/",
+  "image": "sha256:9ec38cacaef85925a3d460e107e44439f6b5650d228cc10249bf9d0b8ebbac72",
+  "runtime": "v22.23.2",
+  "platform": "darwin/arm64",
+  "prefix": "mcp-http-b1a66c59b2",
+  "measurement": "Live HTTP MCP to real disposable Ghost; scripted client, no model inference",
+  "modelTokensPerSecond": null,
+  "actualModelTokens": null,
+  "tokenizer": "cl100k_base",
+  "repetitions": {
+    "reads": 5,
+    "writes": 1,
+    "warmups": 0
+  },
+  "results": [
+    {
+      "id": "tags.add",
+      "operation": "tags_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 28.411541,
+          "requestBytes": 125,
+          "responseBytes": 766,
+          "requestReferenceTokens": 42,
+          "responseReferenceTokens": 269
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tags.browse",
+      "operation": "tags_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.479624999999999,
+          "requestBytes": 82,
+          "responseBytes": 818,
+          "requestReferenceTokens": 28,
+          "responseReferenceTokens": 275
+        },
+        {
+          "durationMs": 8.193667000000005,
+          "requestBytes": 82,
+          "responseBytes": 818,
+          "requestReferenceTokens": 28,
+          "responseReferenceTokens": 275
+        },
+        {
+          "durationMs": 7.924166000000014,
+          "requestBytes": 82,
+          "responseBytes": 818,
+          "requestReferenceTokens": 28,
+          "responseReferenceTokens": 275
+        },
+        {
+          "durationMs": 8.98316699999998,
+          "requestBytes": 82,
+          "responseBytes": 818,
+          "requestReferenceTokens": 28,
+          "responseReferenceTokens": 275
+        },
+        {
+          "durationMs": 8.186541999999974,
+          "requestBytes": 82,
+          "responseBytes": 818,
+          "requestReferenceTokens": 28,
+          "responseReferenceTokens": 275
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tags.read",
+      "operation": "tags_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 7.460167000000013,
+          "requestBytes": 66,
+          "responseBytes": 766,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 269
+        },
+        {
+          "durationMs": 5.846458999999982,
+          "requestBytes": 66,
+          "responseBytes": 766,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 269
+        },
+        {
+          "durationMs": 8.424583999999982,
+          "requestBytes": 66,
+          "responseBytes": 766,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 269
+        },
+        {
+          "durationMs": 6.756000000000029,
+          "requestBytes": 66,
+          "responseBytes": 766,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 269
+        },
+        {
+          "durationMs": 6.071459000000004,
+          "requestBytes": 66,
+          "responseBytes": 766,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 269
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tags.edit",
+      "operation": "tags_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 12.486582999999996,
+          "requestBytes": 107,
+          "responseBytes": 773,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 270
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "images.upload",
+      "operation": "images_upload",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 17.79929199999998,
+          "requestBytes": 257,
+          "responseBytes": 104,
+          "requestReferenceTokens": 105,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Request not understood error, cannot upload image.",
+      "status": "FAIL",
+      "approvalWaitMs": 0,
+      "excludedFromSuccessMetrics": true,
+      "diagnosticResolution": "The original fixture has an invalid PNG IDAT CRC. Its result is preserved; use images.upload-valid-png for the valid upload comparison."
+    },
+    {
+      "id": "images.reject-mime-mismatch",
+      "operation": "images_upload",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 3.7432079999999814,
+          "requestBytes": 111,
+          "responseBytes": 193,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 43
+        }
+      ],
+      "error": "MCP error -32602: Input validation error: Invalid arguments for tool images_upload: Filename extension must match content_type. at filename",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.add",
+      "operation": "posts_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 33.948083,
+          "requestBytes": 243,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 91,
+          "responseReferenceTokens": 2852
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.browse",
+      "operation": "posts_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 12.00491599999998,
+          "requestBytes": 89,
+          "responseBytes": 9077,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2858
+        },
+        {
+          "durationMs": 11.050875000000019,
+          "requestBytes": 89,
+          "responseBytes": 9077,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2858
+        },
+        {
+          "durationMs": 8.996082999999999,
+          "requestBytes": 89,
+          "responseBytes": 9077,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2858
+        },
+        {
+          "durationMs": 9.78820799999994,
+          "requestBytes": 89,
+          "responseBytes": 9077,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2858
+        },
+        {
+          "durationMs": 9.099333999999999,
+          "requestBytes": 89,
+          "responseBytes": 9077,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2858
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.read",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 12.76845800000001,
+          "requestBytes": 67,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2852
+        },
+        {
+          "durationMs": 19.526250000000005,
+          "requestBytes": 67,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2852
+        },
+        {
+          "durationMs": 10.882916000000023,
+          "requestBytes": 67,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2852
+        },
+        {
+          "durationMs": 9.249709000000053,
+          "requestBytes": 67,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2852
+        },
+        {
+          "durationMs": 8.533958999999982,
+          "requestBytes": 67,
+          "responseBytes": 8617,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2852
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.edit",
+      "operation": "posts_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 24.91829199999995,
+          "requestBytes": 150,
+          "responseBytes": 8624,
+          "requestReferenceTokens": 61,
+          "responseReferenceTokens": 2853
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.verify-edit",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 9.995584000000008,
+          "requestBytes": 67,
+          "responseBytes": 8624,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2853
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.stale-edit",
+      "operation": "posts_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 17.940000000000055,
+          "requestBytes": 134,
+          "responseBytes": 103,
+          "requestReferenceTokens": 53,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Saving failed! Someone else is editing this post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.missing",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.571000000000026,
+          "requestBytes": 72,
+          "responseBytes": 97,
+          "requestReferenceTokens": 24,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.add",
+      "operation": "pages_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 38.608999999999924,
+          "requestBytes": 243,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 91,
+          "responseReferenceTokens": 2836
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.browse",
+      "operation": "pages_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 11.8475830000001,
+          "requestBytes": 89,
+          "responseBytes": 9015,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2842
+        },
+        {
+          "durationMs": 8.277124999999955,
+          "requestBytes": 89,
+          "responseBytes": 9015,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2842
+        },
+        {
+          "durationMs": 8.187791999999945,
+          "requestBytes": 89,
+          "responseBytes": 9015,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2842
+        },
+        {
+          "durationMs": 8.77816699999994,
+          "requestBytes": 89,
+          "responseBytes": 9015,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2842
+        },
+        {
+          "durationMs": 8.894209000000046,
+          "requestBytes": 89,
+          "responseBytes": 9015,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 2842
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.read",
+      "operation": "pages_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 10.404541999999992,
+          "requestBytes": 67,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2836
+        },
+        {
+          "durationMs": 9.328416999999945,
+          "requestBytes": 67,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2836
+        },
+        {
+          "durationMs": 8.12033299999996,
+          "requestBytes": 67,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2836
+        },
+        {
+          "durationMs": 8.320542000000046,
+          "requestBytes": 67,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2836
+        },
+        {
+          "durationMs": 8.18837499999995,
+          "requestBytes": 67,
+          "responseBytes": 8561,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2836
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.edit",
+      "operation": "pages_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 26.378667000000064,
+          "requestBytes": 150,
+          "responseBytes": 8568,
+          "requestReferenceTokens": 60,
+          "responseReferenceTokens": 2837
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.verify-edit",
+      "operation": "pages_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 9.682166000000052,
+          "requestBytes": 67,
+          "responseBytes": 8568,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2837
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.stale-edit",
+      "operation": "pages_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 16.063375000000065,
+          "requestBytes": 134,
+          "responseBytes": 103,
+          "requestReferenceTokens": 52,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Saving failed! Someone else is editing this post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.missing",
+      "operation": "pages_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 7.163791999999944,
+          "requestBytes": 72,
+          "responseBytes": 97,
+          "requestReferenceTokens": 24,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read page.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "newsletters.add",
+      "operation": "newsletters_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 12.521041999999966,
+          "requestBytes": 164,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 50,
+          "responseReferenceTokens": 497
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "newsletters.browse",
+      "operation": "newsletters_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 6.2951249999999845,
+          "requestBytes": 92,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 33,
+          "responseReferenceTokens": 503
+        },
+        {
+          "durationMs": 7.571833000000083,
+          "requestBytes": 92,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 33,
+          "responseReferenceTokens": 503
+        },
+        {
+          "durationMs": 8.061124999999947,
+          "requestBytes": 92,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 33,
+          "responseReferenceTokens": 503
+        },
+        {
+          "durationMs": 6.603041999999959,
+          "requestBytes": 92,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 33,
+          "responseReferenceTokens": 503
+        },
+        {
+          "durationMs": 6.550999999999931,
+          "requestBytes": 92,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 33,
+          "responseReferenceTokens": 503
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "newsletters.read",
+      "operation": "newsletters_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 6.529749999999922,
+          "requestBytes": 73,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 497
+        },
+        {
+          "durationMs": 6.398958999999991,
+          "requestBytes": 73,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 497
+        },
+        {
+          "durationMs": 6.052500000000009,
+          "requestBytes": 73,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 497
+        },
+        {
+          "durationMs": 5.754832999999962,
+          "requestBytes": 73,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 497
+        },
+        {
+          "durationMs": 5.481333000000063,
+          "requestBytes": 73,
+          "responseBytes": 1570,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 497
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "newsletters.edit",
+      "operation": "newsletters_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.97804199999996,
+          "requestBytes": 116,
+          "responseBytes": 1577,
+          "requestReferenceTokens": 42,
+          "responseReferenceTokens": 499
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.add",
+      "operation": "members_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 43.385458999999855,
+          "requestBytes": 157,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 57,
+          "responseReferenceTokens": 559
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.browse",
+      "operation": "members_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 10.816250000000082,
+          "requestBytes": 104,
+          "responseBytes": 1354,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 489
+        },
+        {
+          "durationMs": 9.424665999999888,
+          "requestBytes": 104,
+          "responseBytes": 1354,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 489
+        },
+        {
+          "durationMs": 8.196166999999832,
+          "requestBytes": 104,
+          "responseBytes": 1354,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 489
+        },
+        {
+          "durationMs": 8.823208000000022,
+          "requestBytes": 104,
+          "responseBytes": 1354,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 489
+        },
+        {
+          "durationMs": 8.47479199999998,
+          "requestBytes": 104,
+          "responseBytes": 1354,
+          "requestReferenceTokens": 32,
+          "responseReferenceTokens": 489
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.read",
+      "operation": "members_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 9.86437500000011,
+          "requestBytes": 69,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 559
+        },
+        {
+          "durationMs": 8.854332999999997,
+          "requestBytes": 69,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 559
+        },
+        {
+          "durationMs": 8.746208000000024,
+          "requestBytes": 69,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 559
+        },
+        {
+          "durationMs": 8.49008300000014,
+          "requestBytes": 69,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 559
+        },
+        {
+          "durationMs": 8.221209000000044,
+          "requestBytes": 69,
+          "responseBytes": 1523,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 559
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.edit",
+      "operation": "members_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 19.548500000000104,
+          "requestBytes": 105,
+          "responseBytes": 1530,
+          "requestReferenceTokens": 41,
+          "responseReferenceTokens": 561
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.verify-edit",
+      "operation": "members_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 10.738292000000001,
+          "requestBytes": 69,
+          "responseBytes": 1530,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 561
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "users.browse",
+      "operation": "users_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.820249999999987,
+          "requestBytes": 47,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 533
+        },
+        {
+          "durationMs": 7.812290999999959,
+          "requestBytes": 47,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 533
+        },
+        {
+          "durationMs": 6.990000000000009,
+          "requestBytes": 47,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 533
+        },
+        {
+          "durationMs": 5.453625000000102,
+          "requestBytes": 47,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 533
+        },
+        {
+          "durationMs": 5.340249999999969,
+          "requestBytes": 47,
+          "responseBytes": 1666,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 533
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "users.read",
+      "operation": "users_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 6.329291999999896,
+          "requestBytes": 67,
+          "responseBytes": 1584,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 527
+        },
+        {
+          "durationMs": 6.8081670000001395,
+          "requestBytes": 67,
+          "responseBytes": 1584,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 527
+        },
+        {
+          "durationMs": 6.971917000000076,
+          "requestBytes": 67,
+          "responseBytes": 1584,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 527
+        },
+        {
+          "durationMs": 7.068250000000035,
+          "requestBytes": 67,
+          "responseBytes": 1584,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 527
+        },
+        {
+          "durationMs": 6.1420409999998355,
+          "requestBytes": 67,
+          "responseBytes": 1584,
+          "requestReferenceTokens": 29,
+          "responseReferenceTokens": 527
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "users.edit-probe",
+      "operation": "users_edit",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 5.7020840000000135,
+          "requestBytes": 95,
+          "responseBytes": 111,
+          "requestReferenceTokens": 38,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "API tokens do not have permission to access this endpoint",
+      "status": "UNSUPPORTED_OR_FORBIDDEN",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "roles.browse",
+      "operation": "roles_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.0184160000001157,
+          "requestBytes": 47,
+          "responseBytes": 108,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'browse')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "roles.read",
+      "operation": "roles_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.551958999999897,
+          "requestBytes": 51,
+          "responseBytes": 106,
+          "requestReferenceTokens": 12,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'read')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tiers.add",
+      "operation": "tiers_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.6079999999999472,
+          "requestBytes": 124,
+          "responseBytes": 105,
+          "requestReferenceTokens": 42,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'add')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tiers.browse",
+      "operation": "tiers_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.702792000000045,
+          "requestBytes": 47,
+          "responseBytes": 108,
+          "requestReferenceTokens": 14,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'browse')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tiers.read",
+      "operation": "tiers_read",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 2.3414170000000922,
+          "requestBytes": 67,
+          "responseBytes": 106,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'read')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tiers.edit",
+      "operation": "tiers_edit",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 2.7922909999999774,
+          "requestBytes": 103,
+          "responseBytes": 106,
+          "requestReferenceTokens": 41,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'edit')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "offers.add",
+      "operation": "offers_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.5779999999999745,
+          "requestBytes": 201,
+          "responseBytes": 105,
+          "requestReferenceTokens": 73,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'add')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "offers.browse",
+      "operation": "offers_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.2636250000000473,
+          "requestBytes": 48,
+          "responseBytes": 108,
+          "requestReferenceTokens": 13,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'browse')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "offers.read",
+      "operation": "offers_read",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 2.509999999999991,
+          "requestBytes": 68,
+          "responseBytes": 106,
+          "requestReferenceTokens": 24,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'read')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "offers.edit",
+      "operation": "offers_edit",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 2.7574580000000424,
+          "requestBytes": 104,
+          "responseBytes": 106,
+          "requestReferenceTokens": 40,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'edit')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "invites.add",
+      "operation": "invites_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.4346250000000964,
+          "requestBytes": 125,
+          "responseBytes": 105,
+          "requestReferenceTokens": 44,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'add')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "invites.browse",
+      "operation": "invites_browse",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 2.771791000000121,
+          "requestBytes": 49,
+          "responseBytes": 108,
+          "requestReferenceTokens": 14,
+          "responseReferenceTokens": 26
+        }
+      ],
+      "error": "Cannot read properties of undefined (reading 'browse')",
+      "status": "UNSUPPORTED",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "webhooks.add",
+      "operation": "webhooks_add",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 15.867707999999993,
+          "requestBytes": 149,
+          "responseBytes": 528,
+          "requestReferenceTokens": 43,
+          "responseReferenceTokens": 198
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "webhooks.edit",
+      "operation": "webhooks_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 18.81874999999991,
+          "requestBytes": 114,
+          "responseBytes": 535,
+          "requestReferenceTokens": 45,
+          "responseReferenceTokens": 201
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "users.delete-probe",
+      "operation": "users_delete",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 12.025707999999895,
+          "requestBytes": 69,
+          "responseBytes": 101,
+          "requestReferenceTokens": 24,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "BLOCKED",
+      "approvalWaitMs": 0.0014999999998508429
+    },
+    {
+      "id": "tiers.delete-probe",
+      "operation": "tiers_delete",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 8.933166999999912,
+          "requestBytes": 69,
+          "responseBytes": 101,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "BLOCKED",
+      "approvalWaitMs": 0.0015830000002097222
+    },
+    {
+      "id": "offers.delete-probe",
+      "operation": "offers_delete",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 8.572958000000199,
+          "requestBytes": 70,
+          "responseBytes": 101,
+          "requestReferenceTokens": 24,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "BLOCKED",
+      "approvalWaitMs": 0.0011669999998957792
+    },
+    {
+      "id": "invites.delete-probe",
+      "operation": "invites_delete",
+      "argumentsKind": "nonexistent-target-probe",
+      "samples": [
+        {
+          "durationMs": 8.784541999999874,
+          "requestBytes": 71,
+          "responseBytes": 101,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "BLOCKED",
+      "approvalWaitMs": 0.0012080000001333246
+    },
+    {
+      "id": "images.upload-valid-png",
+      "operation": "images_upload",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 20.29683399999999,
+          "requestBytes": 263,
+          "responseBytes": 172,
+          "requestReferenceTokens": 106,
+          "responseReferenceTokens": 65
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.read-before-image",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 13.189542000000017,
+          "requestBytes": 67,
+          "responseBytes": 8624,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 2853
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.attach-image",
+      "operation": "posts_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 27.506542000000024,
+          "requestBytes": 201,
+          "responseBytes": 8699,
+          "requestReferenceTokens": 75,
+          "responseReferenceTokens": 2879
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.read-before-image",
+      "operation": "pages_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 11.319583000000023,
+          "requestBytes": 67,
+          "responseBytes": 8568,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 2837
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.attach-image",
+      "operation": "pages_edit",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 21.276791000000003,
+          "requestBytes": 201,
+          "responseBytes": 8643,
+          "requestReferenceTokens": 74,
+          "responseReferenceTokens": 2863
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.delete-declined",
+      "operation": "posts_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 87111.189417,
+          "requestBytes": 69,
+          "responseBytes": 85,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 32
+        }
+      ],
+      "error": "Expected an explicit error",
+      "status": "FAIL",
+      "approvalWaitMs": 87071.98095900001,
+      "originalStatus": "FAIL",
+      "diagnosticResolution": "User accepted deletion. The original controller incorrectly expected a decline; the accepted outcome is now verified through MCP.",
+      "excludedFromSuccessMetrics": true
+    },
+    {
+      "id": "posts.verify-declined-deletion",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.797166000003926,
+          "requestBytes": 67,
+          "responseBytes": 97,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read post.",
+      "status": "FAIL",
+      "approvalWaitMs": 0,
+      "originalStatus": "FAIL",
+      "diagnosticResolution": "User accepted deletion. The original controller incorrectly expected a decline; the accepted outcome is now verified through MCP.",
+      "excludedFromSuccessMetrics": true
+    },
+    {
+      "id": "posts.verify-approved-deletion",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 9.86308299999996,
+          "requestBytes": 67,
+          "responseBytes": 97,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "posts.delete-confirmation",
+      "operation": "posts_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 87111.189417,
+          "requestBytes": 69,
+          "responseBytes": 85,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 32
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 87071.98095900001,
+      "originalStatus": "FAIL",
+      "diagnosticResolution": "User accepted deletion. The original controller incorrectly expected a decline; the accepted outcome is now verified through MCP.",
+      "excludedFromSuccessMetrics": false
+    },
+    {
+      "id": "tags.delete",
+      "operation": "tags_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 105111.150125,
+          "requestBytes": 68,
+          "responseBytes": 101,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "FAIL",
+      "approvalWaitMs": 105092.39695800001
+    },
+    {
+      "id": "pages.delete",
+      "operation": "pages_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 105108.560875,
+          "requestBytes": 69,
+          "responseBytes": 101,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "FAIL",
+      "approvalWaitMs": 105090.609208
+    },
+    {
+      "id": "newsletters.delete",
+      "operation": "newsletters_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 105117.03412499999,
+          "requestBytes": 75,
+          "responseBytes": 101,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "FAIL",
+      "approvalWaitMs": 105092.62225
+    },
+    {
+      "id": "members.delete",
+      "operation": "members_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 105112.49674999999,
+          "requestBytes": 71,
+          "responseBytes": 101,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "FAIL",
+      "approvalWaitMs": 105093.054542
+    },
+    {
+      "id": "webhooks.delete",
+      "operation": "webhooks_delete",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 105115.940708,
+          "requestBytes": 72,
+          "responseBytes": 101,
+          "requestReferenceTokens": 27,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Deletion blocked: confirmation was not granted.",
+      "status": "FAIL",
+      "approvalWaitMs": 105092.896125
+    },
+    {
+      "id": "posts.verify-deleted",
+      "operation": "posts_read",
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 10.853082999994513,
+          "requestBytes": 67,
+          "responseBytes": 97,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tags.delete",
+      "operation": "tags_delete",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 50.50725,
+          "requestBytes": 68,
+          "responseBytes": 84,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 31
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0.28120899999998983
+    },
+    {
+      "id": "pages.delete",
+      "operation": "pages_delete",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 62.250292,
+          "requestBytes": 69,
+          "responseBytes": 85,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 31
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0.16358299999996007
+    },
+    {
+      "id": "newsletters.delete",
+      "operation": "newsletters_delete",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 32.525375,
+          "requestBytes": 75,
+          "responseBytes": 110,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 28
+        }
+      ],
+      "error": "Request could not be served, the endpoint was not found.",
+      "status": "FAIL",
+      "approvalWaitMs": 0.11704200000002629
+    },
+    {
+      "id": "members.delete",
+      "operation": "members_delete",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 68.36616700000002,
+          "requestBytes": 71,
+          "responseBytes": 87,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 31
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0.14516700000001492
+    },
+    {
+      "id": "webhooks.delete",
+      "operation": "webhooks_delete",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 47.29254100000003,
+          "requestBytes": 72,
+          "responseBytes": 88,
+          "requestReferenceTokens": 27,
+          "responseReferenceTokens": 33
+        }
+      ],
+      "status": "PASS",
+      "approvalWaitMs": 0.10304200000001629
+    },
+    {
+      "id": "posts.verify-deleted",
+      "operation": "posts_read",
+      "attempt": 2,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 7.7397079999999505,
+          "requestBytes": 67,
+          "responseBytes": 97,
+          "requestReferenceTokens": 26,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read post.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "pages.verify-deleted",
+      "operation": "pages_read",
+      "attempt": 1,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 7.8694999999999595,
+          "requestBytes": 67,
+          "responseBytes": 97,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read page.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "tags.verify-deleted",
+      "operation": "tags_read",
+      "attempt": 1,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 5.888666999999998,
+          "requestBytes": 66,
+          "responseBytes": 96,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read tag.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    },
+    {
+      "id": "members.verify-deleted",
+      "operation": "members_read",
+      "attempt": 1,
+      "argumentsKind": "synthetic-fixture",
+      "samples": [
+        {
+          "durationMs": 8.276458999999988,
+          "requestBytes": 69,
+          "responseBytes": 99,
+          "requestReferenceTokens": 25,
+          "responseReferenceTokens": 25
+        }
+      ],
+      "error": "Resource not found error, cannot read member.",
+      "status": "PASS_NEGATIVE",
+      "approvalWaitMs": 0
+    }
+  ],
+  "approvals": [
+    {
+      "id": "53dc9a7d-eac2-4887-beef-571f61c934e3",
+      "entityId": "03b59480566766d8d74130b3",
+      "operation": "users_delete",
+      "message": "Confirm deletion of Ghost user with ID \"03b59480566766d8d74130b3\". The staff user will be permanently deleted and their admin access revoked. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:52:15.565Z",
+      "action": "decline",
+      "source": "safety-rejection-not-a-human-approval",
+      "waitMs": 0.0014999999998508429
+    },
+    {
+      "id": "e33a8bbf-5d2c-4c8d-bc2f-aef244cac6e9",
+      "entityId": "03b59480566766d8d74130b3",
+      "operation": "tiers_delete",
+      "message": "Confirm deletion of Ghost tier with ID \"03b59480566766d8d74130b3\". The tier will be permanently deleted, potentially affecting subscribed members. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:52:15.576Z",
+      "action": "decline",
+      "source": "safety-rejection-not-a-human-approval",
+      "waitMs": 0.0015830000002097222
+    },
+    {
+      "id": "4213a777-3b08-4da3-ae48-09b8f06e3459",
+      "entityId": "03b59480566766d8d74130b3",
+      "operation": "offers_delete",
+      "message": "Confirm deletion of Ghost offer with ID \"03b59480566766d8d74130b3\". The offer will be permanently deleted and its redemption code will stop working. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:52:15.585Z",
+      "action": "decline",
+      "source": "safety-rejection-not-a-human-approval",
+      "waitMs": 0.0011669999998957792
+    },
+    {
+      "id": "45e03a9b-915a-4467-9ead-e793960ffb15",
+      "entityId": "03b59480566766d8d74130b3",
+      "operation": "invites_delete",
+      "message": "Confirm deletion of Ghost invite with ID \"03b59480566766d8d74130b3\". The invitation will be revoked and its link will stop working. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:52:15.595Z",
+      "action": "decline",
+      "source": "safety-rejection-not-a-human-approval",
+      "waitMs": 0.0012080000001333246
+    },
+    {
+      "id": "ede3cee6-1c0b-4a7e-9c98-201fc5b993cb",
+      "entityId": "6b17389e17ea0f00012aeb6a",
+      "operation": "posts_delete",
+      "message": "Confirm deletion of Ghost post with ID \"6b17389e17ea0f00012aeb6a\". The post and its content will be permanently deleted. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:53:40.746Z",
+      "action": "accept",
+      "source": "user-form-bridge",
+      "answeredAt": "2026-12-07T22:55:07.818Z",
+      "waitMs": 87071.98095900001
+    },
+    {
+      "id": "731c7218-21e8-4ece-8665-8d75da847538",
+      "entityId": "6b17389e17ea0f00012aeb70",
+      "operation": "pages_delete",
+      "message": "Confirm deletion of Ghost page with ID \"6b17389e17ea0f00012aeb70\". The page and its content will be permanently deleted. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:55:50.982Z",
+      "action": "cancel",
+      "source": "confirmation-timeout",
+      "waitMs": 105090.609208
+    },
+    {
+      "id": "26208c9c-ee15-43c5-85fe-00054dab3135",
+      "entityId": "6b17389e17ea0f00012aeb67",
+      "operation": "tags_delete",
+      "message": "Confirm deletion of Ghost tag with ID \"6b17389e17ea0f00012aeb67\". The tag will be permanently deleted and removed from posts. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:55:50.984Z",
+      "action": "cancel",
+      "source": "confirmation-timeout",
+      "waitMs": 105092.39695800001
+    },
+    {
+      "id": "0addc0d4-cd01-46d6-ad06-a43700266e76",
+      "entityId": "6b17389f17ea0f00012aeb78",
+      "operation": "members_delete",
+      "message": "Confirm deletion of Ghost member with ID \"6b17389f17ea0f00012aeb78\". The member will be permanently deleted and active subscriptions will be cancelled. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:55:50.985Z",
+      "action": "cancel",
+      "source": "confirmation-timeout",
+      "waitMs": 105093.054542
+    },
+    {
+      "id": "38cb5d8f-3d89-4ffc-be47-acafaa5f777f",
+      "entityId": "6b17389f17ea0f00012aeb7d",
+      "operation": "webhooks_delete",
+      "message": "Confirm deletion of Ghost webhook with ID \"6b17389f17ea0f00012aeb7d\". The webhook will be permanently deleted and future notifications will stop. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:55:50.987Z",
+      "action": "cancel",
+      "source": "confirmation-timeout",
+      "waitMs": 105092.896125
+    },
+    {
+      "id": "96c8d1c3-7f6c-43ce-a669-eb6b770e35f0",
+      "entityId": "6b17389f17ea0f00012aeb76",
+      "operation": "newsletters_delete",
+      "message": "Confirm deletion of Ghost newsletter with ID \"6b17389f17ea0f00012aeb76\". The newsletter will be permanently deleted and all members unsubscribed. This cannot be undone.",
+      "receivedAt": "2026-12-07T22:55:50.988Z",
+      "action": "cancel",
+      "source": "confirmation-timeout",
+      "waitMs": 105092.62225
+    },
+    {
+      "id": "370a7437-2271-4d88-9146-c840b3d60b57",
+      "entityId": "6b17389e17ea0f00012aeb67",
+      "operation": "tags_delete",
+      "message": "Confirm deletion of Ghost tag with ID \"6b17389e17ea0f00012aeb67\". The tag will be permanently deleted and removed from posts. This cannot be undone.",
+      "receivedAt": "2026-12-07T23:01:27.797Z",
+      "action": "accept",
+      "source": "user-form-exact-id-one-use-consent",
+      "answeredAt": "2026-12-07T23:01:27.798Z",
+      "waitMs": 0.28120899999998983
+    },
+    {
+      "id": "2e48d23a-e788-48d9-aa08-6d3c813ea603",
+      "entityId": "6b17389f17ea0f00012aeb78",
+      "operation": "members_delete",
+      "message": "Confirm deletion of Ghost member with ID \"6b17389f17ea0f00012aeb78\". The member will be permanently deleted and active subscriptions will be cancelled. This cannot be undone.",
+      "receivedAt": "2026-12-07T23:01:27.799Z",
+      "action": "accept",
+      "source": "user-form-exact-id-one-use-consent",
+      "answeredAt": "2026-12-07T23:01:27.799Z",
+      "waitMs": 0.14516700000001492
+    },
+    {
+      "id": "fedc603d-867d-4583-b347-80e518766b59",
+      "entityId": "6b17389f17ea0f00012aeb7d",
+      "operation": "webhooks_delete",
+      "message": "Confirm deletion of Ghost webhook with ID \"6b17389f17ea0f00012aeb7d\". The webhook will be permanently deleted and future notifications will stop. This cannot be undone.",
+      "receivedAt": "2026-12-07T23:01:27.801Z",
+      "action": "accept",
+      "source": "user-form-exact-id-one-use-consent",
+      "answeredAt": "2026-12-07T23:01:27.801Z",
+      "waitMs": 0.10304200000001629
+    },
+    {
+      "id": "c907dfb6-ba5a-40bf-a69b-ea78979be865",
+      "entityId": "6b17389e17ea0f00012aeb70",
+      "operation": "pages_delete",
+      "message": "Confirm deletion of Ghost page with ID \"6b17389e17ea0f00012aeb70\". The page and its content will be permanently deleted. This cannot be undone.",
+      "receivedAt": "2026-12-07T23:01:27.802Z",
+      "action": "accept",
+      "source": "user-form-exact-id-one-use-consent",
+      "answeredAt": "2026-12-07T23:01:27.802Z",
+      "waitMs": 0.16358299999996007
+    },
+    {
+      "id": "229c76bc-7678-4027-8208-f0bd4ff053f7",
+      "entityId": "6b17389f17ea0f00012aeb76",
+      "operation": "newsletters_delete",
+      "message": "Confirm deletion of Ghost newsletter with ID \"6b17389f17ea0f00012aeb76\". The newsletter will be permanently deleted and all members unsubscribed. This cannot be undone.",
+      "receivedAt": "2026-12-07T23:01:27.804Z",
+      "action": "accept",
+      "source": "user-form-exact-id-one-use-consent",
+      "answeredAt": "2026-12-07T23:01:27.804Z",
+      "waitMs": 0.11704200000002629
+    }
+  ],
+  "discovery": [],
+  "completed": true,
+  "connections": [
+    {
+      "phase": "setup",
+      "durationMs": 43.48370799999998,
+      "toolCount": 48
+    },
+    {
+      "phase": "image",
+      "durationMs": 31.052959000000016,
+      "toolCount": 48
+    },
+    {
+      "phase": "decline",
+      "durationMs": 28.143541999999997,
+      "toolCount": 48
+    },
+    {
+      "phase": "confirmation",
+      "durationMs": 27.582791999999984,
+      "toolCount": 48
+    },
+    {
+      "phase": "cleanup",
+      "durationMs": 27.795207999999974,
+      "toolCount": 48
+    },
+    {
+      "phase": "cleanup",
+      "durationMs": 27.164083000000005,
+      "toolCount": 48
+    }
+  ],
+  "topLevelToolCount": 48,
+  "topLevelCatalogReferenceTokens": 12595,
+  "operationNames": [
+    "images_upload",
+    "invites_add",
+    "invites_browse",
+    "invites_delete",
+    "members_add",
+    "members_browse",
+    "members_delete",
+    "members_edit",
+    "members_read",
+    "newsletters_add",
+    "newsletters_browse",
+    "newsletters_delete",
+    "newsletters_edit",
+    "newsletters_read",
+    "offers_add",
+    "offers_browse",
+    "offers_delete",
+    "offers_edit",
+    "offers_read",
+    "pages_add",
+    "pages_browse",
+    "pages_delete",
+    "pages_edit",
+    "pages_read",
+    "posts_add",
+    "posts_browse",
+    "posts_delete",
+    "posts_edit",
+    "posts_read",
+    "roles_browse",
+    "roles_read",
+    "tags_add",
+    "tags_browse",
+    "tags_delete",
+    "tags_edit",
+    "tags_read",
+    "tiers_add",
+    "tiers_browse",
+    "tiers_delete",
+    "tiers_edit",
+    "tiers_read",
+    "users_browse",
+    "users_delete",
+    "users_edit",
+    "users_read",
+    "webhooks_add",
+    "webhooks_delete",
+    "webhooks_edit"
+  ],
+  "remainingFixtures": [
+    {
+      "resource": "tags",
+      "id": "6b17389e17ea0f00012aeb67",
+      "label": "mcp-http-b1a66c59b2",
+      "deleted": true
+    },
+    {
+      "resource": "posts",
+      "id": "6b17389e17ea0f00012aeb6a",
+      "label": "mcp-http-b1a66c59b2-posts",
+      "deleted": true
+    },
+    {
+      "resource": "pages",
+      "id": "6b17389e17ea0f00012aeb70",
+      "label": "mcp-http-b1a66c59b2-pages",
+      "deleted": true
+    },
+    {
+      "resource": "newsletters",
+      "id": "6b17389f17ea0f00012aeb76",
+      "label": "mcp-http-b1a66c59b2-newsletter",
+      "deleted": false
+    },
+    {
+      "resource": "members",
+      "id": "6b17389f17ea0f00012aeb78",
+      "label": "mcp-http-b1a66c59b2",
+      "deleted": true
+    },
+    {
+      "resource": "webhooks",
+      "id": "6b17389f17ea0f00012aeb7d",
+      "label": "mcp-http-b1a66c59b2-webhook",
+      "deleted": true
+    }
+  ],
+  "phase": "complete-with-explicit-limitations",
+  "uploadedImages": [
+    {
+      "url": "http://fluent-ui.local/content/images/2026/12/mcp-http-b1a66c59b2-valid.png",
+      "ref": "mcp-http-b1a66c59b2"
+    }
+  ],
+  "operationCoverage": [
+    {
+      "operation": "images_upload",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS_NEGATIVE",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "invites_add",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "invites_browse",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "invites_delete",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "BLOCKED"
+      ]
+    },
+    {
+      "operation": "members_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "members_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "members_delete",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "members_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "members_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE"
+      ]
+    },
+    {
+      "operation": "newsletters_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "newsletters_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "newsletters_delete",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "FAIL"
+      ]
+    },
+    {
+      "operation": "newsletters_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "newsletters_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "offers_add",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "offers_browse",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "offers_delete",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "BLOCKED"
+      ]
+    },
+    {
+      "operation": "offers_edit",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "offers_read",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "pages_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "pages_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "pages_delete",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "pages_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE"
+      ]
+    },
+    {
+      "operation": "pages_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE"
+      ]
+    },
+    {
+      "operation": "posts_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "posts_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "posts_delete",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "posts_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE"
+      ]
+    },
+    {
+      "operation": "posts_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE",
+        "FAIL"
+      ]
+    },
+    {
+      "operation": "roles_browse",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "roles_read",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "tags_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "tags_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "tags_delete",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "tags_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "tags_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS",
+        "PASS_NEGATIVE"
+      ]
+    },
+    {
+      "operation": "tiers_add",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "tiers_browse",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "tiers_delete",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "BLOCKED"
+      ]
+    },
+    {
+      "operation": "tiers_edit",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "tiers_read",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED"
+      ]
+    },
+    {
+      "operation": "users_browse",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "users_delete",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "BLOCKED"
+      ]
+    },
+    {
+      "operation": "users_edit",
+      "attempted": true,
+      "happyPathPassed": false,
+      "statuses": [
+        "UNSUPPORTED_OR_FORBIDDEN"
+      ]
+    },
+    {
+      "operation": "users_read",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "webhooks_add",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    },
+    {
+      "operation": "webhooks_delete",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "FAIL",
+        "PASS"
+      ]
+    },
+    {
+      "operation": "webhooks_edit",
+      "attempted": true,
+      "happyPathPassed": true,
+      "statuses": [
+        "PASS"
+      ]
+    }
+  ],
+  "finishedAt": "2026-12-07T23:01:27.893Z"
+}

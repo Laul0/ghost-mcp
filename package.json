@@ -1,6 +1,6 @@
 {
     "name": "@Laul0/ghost-mcp",
-    "version": "0.2.0",
+    "version": "1.2.0",
     "description": "MCP server for using the Ghost API",
     "main": "build/server.js",
     "bin": {
@@ -14,6 +14,12 @@
         "start": "node build/server.js",
         "prepare": "npm run build",
         "test": "vitest run",
+        "test:transports": "node scripts/check-transports.mjs",
+        "test:docker": "node scripts/check-docker.mjs",
+        "test:live": "node scripts/test-live-http.mjs",
+        "benchmark:classic": "MCP_BENCHMARK_MODE=classic vitest run src/performance.spec.ts",
+        "benchmark:codemode": "MCP_BENCHMARK_MODE=codemode vitest run src/performance.spec.ts",
+        "benchmark:compare": "node scripts/compare-performance.mjs",
         "eval:offline": "a365 develop-mcp evaluate --server-url \"${MCP_EVAL_URL:-http://localhost:3000/}\" --output-dir \"./eval\" --eval-engine none",
         "eval:llm": "a365 develop-mcp evaluate --server-url \"${MCP_EVAL_URL:-http://localhost:3000/}\" --output-dir \"./eval\" --eval-engine auto"
     },
@@ -29,9 +35,11 @@
         "@tryghost/admin-api": "^1.14.16",
         "axios": "^1.20.0",
         "form-data": "4.0.6",
+        "quickjs-emscripten": "0.32.0",
         "zod": "4.6.7"
     },
     "devDependencies": {
+        "js-tiktoken": "1.0.21",
         "@types/axios": "^0.9.36",
         "@types/node": "^22.14.1",
         "typescript": "^5.8.3",

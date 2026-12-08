@@ -22,6 +22,78 @@ A Model Context Protocol (MCP) server for interacting with Ghost CMS through LLM
 
 ## Usage
 
+### Docker-hosted Code Mode
+
+Set `MCP_TOOL_MODE=codemode` to expose two tools instead of the classic operation
+catalog:
+
+- `ghost_search`: find operations and their complete input schemas. Exact
+  operation names take precedence; comma-separated terms are alternatives.
+- `ghost_execute`: run an async JavaScript function body using
+  `await ghost.call("posts_read", {slug: "hello"})`, then return only the JSON
+  fields needed by the agent.
+
+Execution uses a fresh QuickJS WebAssembly runtime, not Node `eval` or `vm`.
+There is no filesystem, process, arbitrary network access, or module loader.
+Credentials stay in the host's request context. Existing Ghost handlers still
+validate arguments, enforce edit timestamps and request deletion confirmation.
+`ghost_execute` is explicitly destructive-capable: it can invoke any existing
+operation, including publishing and deletion, with the caller's permissions.
+
+Limits are 16,000 source characters, 32 MiB guest heap, 100 ms JavaScript CPU,
+150 seconds wall time, 32 operations, 64 KiB arguments/output, and 1 MiB per
+operation response. At most eight executions run concurrently. Use bounded
+pages and await every operation. This is not a transaction: completed or
+already-dispatched writes cannot be rolled back on failure/cancellation.
+Treat upstream content as untrusted; sandboxing does not prevent an agent from
+choosing a harmful authorized Ghost operation. Keep normal client approvals.
+
+The default remains `MCP_TOOL_MODE=classic` for compatibility; unknown values
+fail explicitly. Both HTTP and stdio use the same mode selection. The local
+development compose file defaults to Code Mode (override with `MCP_TOOL_MODE=classic`
+when starting compose); the production compose file is
+unchanged. No Cloudflare account or service is required.
+The sample [registration manifest](ghost-mcp-registration.json) describes Code
+Mode and must only be used with an endpoint configured for that mode.
+
+See [tests-performances.md](tests-performances.md) for the automated test grid,
+saved before/after measurements, reference-token accounting and limitations.
+Its live HTTP section records all 48 operation attempts per mode against the
+disposable LAB, including failures and blocked paths, separately from mock tests.
+
+#### Agent skill for Code Mode
+
+The portable [ghost-codemode skill](.github/skills/ghost-codemode/SKILL.md)
+teaches targeted schema discovery, bounded workflows, compact results and write
+safeguards. It is **Code Mode only** and does not embed the full operation
+catalog. Guidance is loaded when relevant; this does not establish a measured
+token or latency improvement.
+
+- **Copilot in VS Code / Copilot CLI:** keep the
+  `.github/skills/ghost-codemode/` directory in the workspace repository, or copy
+  it into the corresponding location in another repository. Connect the MCP
+  separately and verify that both `ghost_search` and `ghost_execute` are
+  available. In VS Code, check **Chat: Open Customizations > Skills** and invoke
+  `/ghost-codemode` to verify discovery. See the
+  [Agent Skills documentation](https://code.visualstudio.com/docs/agent-customization/agent-skills).
+- **Copilot Studio, Microsoft Copilot harness:** open the agent, select
+  **Build > Skills > Add skill > Upload a skill**, and upload the linked
+  `SKILL.md` file. Add/refresh the MCP connection separately and verify that it
+  exposes the two Code Mode tools. See Microsoft's
+  [skill upload instructions](https://learn.microsoft.com/microsoft-copilot-studio/agents-experience/skills-add-existing).
+  These steps are harness-specific; do not assume the same upload UI exists in
+  every Copilot Studio experience.
+
+For the original connection walkthrough, see
+[Connecter Ghost CMS a Copilot Studio](https://blog.lsonline.fr/2026/08/23/ghost-mcp-copilot-studio/).
+That article describes the legacy setup; the skill supplements it for an
+endpoint configured with `MCP_TOOL_MODE=codemode`.
+
+The repository skill is not automatically installed by the Docker image, npm
+package or MCP registration manifest. No MCP skill-delivery endpoint is added.
+Installing it does not grant deletion consent or bypass client approvals;
+verify confirmation support in the intended client before testing deletions.
+
 ### Confirmation for deletions
 
 Every delete tool requests explicit confirmation through MCP form elicitation,

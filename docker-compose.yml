@@ -35,6 +35,7 @@ services:
       - GHOST_API_URL=https://your-ghost-site.example
       - MCP_TRANSPORT=http
       - MCP_PORT=3000
+      - MCP_TOOL_MODE=${MCP_TOOL_MODE:-codemode}
     ports:
       - "3000:3000"
     # Keep stdin open so the MCP stdio transport works correctly
