@@ -1,4 +1,0 @@
-{"mode":"classic","transport":"stdio","tools":48,"outcome":"pass"}
-{"mode":"classic","transport":"http","tools":48,"outcome":"pass"}
-{"mode":"codemode","transport":"stdio","tools":2,"outcome":"pass"}
-{"mode":"codemode","transport":"http","tools":2,"outcome":"pass"}

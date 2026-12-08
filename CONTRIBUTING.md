@@ -95,23 +95,9 @@ The goal is 100/100: use the report's action items to guide changes, then regene
 
 ## Benchmarking agent performance
 
-The offline unit/protocol section of the [performance test grid](tests-performances.md)
-uses synthetic Ghost responses. Use `npm run benchmark:classic` and
-`npm run benchmark:codemode` under Node 22.12+ to save protocol timings and
-reference-token counts in `benchmarks/`. These are not model generation speeds
-or actual billed token counts.
-
-The same document separately records the real local HTTP endpoint comparison.
-Use `npm run test:live -- <mode> <phase> <private-control-directory>` only against
-the confirmed disposable LAB. It creates fixtures and requires explicit human
-consent for their deletion. Preserve legacy results before switching modes;
-never auto-accept every elicitation or treat unsupported operations as passing.
-
-Use the [local VS Code benchmark](docs/benchmark.md) to compare classic MCP and
-Docker-hosted Code Mode with fixed synthetic Ghost fixtures. It covers token
-usage, latency, correctness, backend work and confirmed draft mutations. Capture
-the classic baseline before changing the server. This runtime benchmark is
-separate from the Agent 365 tool-quality evaluation above; it must never run
+Benchmark experiments are maintained separately on the
+[`tests/benchmodes` branch](https://github.com/Laul0/ghost-mcp/tree/tests/benchmodes).
+They are separate from the Agent 365 tool-quality evaluation above; never run
 mutation cases against production.
 
 ## Working with the Ghost Admin API
