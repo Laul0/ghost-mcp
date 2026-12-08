@@ -93,13 +93,6 @@ This repo can be scored against Microsoft's [MCP server evaluation guidance](htt
 
 The goal is 100/100: use the report's action items to guide changes, then regenerate and review the report after each iteration. Treat the score as a quality signal, not a guarantee of compliance: semantic checks involve judgment, and some deterministic recommendations (such as fewer tools or parameters, or different tool names) can conflict with API compatibility or Ghost Admin API coverage. Document and deliberately resolve those tradeoffs rather than changing public tool names or splitting tools solely to chase the score. Keep HTTP and stdio/npx behavior covered by tests when changing shared tool schemas; the evaluation itself inspects `tools/list` and does not invoke Ghost API operations.
 
-## Benchmarking agent performance
-
-Benchmark experiments are maintained separately on the
-[`tests/benchmodes` branch](https://github.com/Laul0/ghost-mcp/tree/tests/benchmodes).
-They are separate from the Agent 365 tool-quality evaluation above; never run
-mutation cases against production.
-
 ## Working with the Ghost Admin API
 
 This server is a thin MCP wrapper around [`@tryghost/admin-api`](https://ghost.org/docs/admin-api/). Understanding how the wrapper is structured makes it easier to add tools or react to upstream API changes.

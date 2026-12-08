@@ -56,9 +56,6 @@ unchanged. No Cloudflare account or service is required.
 The sample [registration manifest](ghost-mcp-registration.json) describes Code
 Mode and must only be used with an endpoint configured for that mode.
 
-Benchmark experiments and their limitations are maintained separately on the
-[`tests/benchmodes` branch](https://github.com/Laul0/ghost-mcp/tree/tests/benchmodes).
-
 #### Agent skill for Code Mode
 
 The portable [ghost-codemode skill](.github/skills/ghost-codemode/SKILL.md)
