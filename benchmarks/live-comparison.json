@@ -1,0 +1,1501 @@
+{
+  "generatedAt": "2026-12-08T01:05:36.380Z",
+  "endpoint": "http://0.0.0.0:3000/",
+  "image": "sha256:9ec38cacaef85925a3d460e107e44439f6b5650d228cc10249bf9d0b8ebbac72",
+  "runtime": "v22.23.2",
+  "platform": "darwin/arm64",
+  "measurement": "Live HTTP MCP with real Ghost, fixed scripted cases and projected Code Mode responses; no model inference",
+  "modelTokensPerSecond": null,
+  "actualModelTokens": null,
+  "metadata": {
+    "classicStartedAt": "2026-12-07T22:52:14.487Z",
+    "classicFinishedAt": "2026-12-07T23:01:27.893Z",
+    "codemodeStartedAt": "2026-12-07T23:02:03.548Z",
+    "codemodeFinishedAt": "2026-12-07T23:10:16.461Z",
+    "topLevelTools": {
+      "classic": 48,
+      "codemode": 2
+    },
+    "topLevelCatalogReferenceTokens": {
+      "classic": 12595,
+      "codemode": 449
+    },
+    "codemodeOperationDiscovery": {
+      "calls": 5,
+      "durationMs": 31.22049800000002,
+      "requestReferenceTokens": 100,
+      "responseReferenceTokens": 14529
+    }
+  },
+  "operations": [
+    {
+      "operation": "images_upload",
+      "classic": {
+        "caseId": "images.upload-valid-png",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 20.29683399999999,
+        "p95Ms": 20.29683399999999,
+        "requestReferenceTokens": 106,
+        "responseReferenceTokens": 65,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "images.upload-valid-png",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 17.60866699999997,
+        "p95Ms": 17.60866699999997,
+        "requestReferenceTokens": 245,
+        "responseReferenceTokens": 54,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "invites_add",
+      "classic": {
+        "caseId": "invites.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.4346250000000964,
+        "p95Ms": 2.4346250000000964,
+        "requestReferenceTokens": 44,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      },
+      "codemode": {
+        "caseId": "invites.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.927499999999782,
+        "p95Ms": 4.927499999999782,
+        "requestReferenceTokens": 184,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      }
+    },
+    {
+      "operation": "invites_browse",
+      "classic": {
+        "caseId": "invites.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.771791000000121,
+        "p95Ms": 2.771791000000121,
+        "requestReferenceTokens": 14,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      },
+      "codemode": {
+        "caseId": "invites.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 5.197957999999971,
+        "p95Ms": 5.197957999999971,
+        "requestReferenceTokens": 155,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      }
+    },
+    {
+      "operation": "invites_delete",
+      "classic": {
+        "caseId": "invites.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.784541999999874,
+        "p95Ms": 8.784541999999874,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0012080000001333246,
+        "error": "Deletion blocked: confirmation was not granted."
+      },
+      "codemode": {
+        "caseId": "invites.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.83549999999991,
+        "p95Ms": 8.83549999999991,
+        "requestReferenceTokens": 166,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0019579999998313724,
+        "error": "Deletion blocked: confirmation was not granted."
+      }
+    },
+    {
+      "operation": "members_add",
+      "classic": {
+        "caseId": "members.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 43.385458999999855,
+        "p95Ms": 43.385458999999855,
+        "requestReferenceTokens": 57,
+        "responseReferenceTokens": 559,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "members.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 36.16333399999985,
+        "p95Ms": 36.16333399999985,
+        "requestReferenceTokens": 204,
+        "responseReferenceTokens": 78,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "members_browse",
+      "classic": {
+        "caseId": "members.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.823208000000022,
+        "p95Ms": 10.816250000000082,
+        "requestReferenceTokens": 32,
+        "responseReferenceTokens": 489,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "members.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 11.9849999999999,
+        "p95Ms": 15.5685840000001,
+        "requestReferenceTokens": 182,
+        "responseReferenceTokens": 80,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "members_delete",
+      "classic": {
+        "caseId": "members.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 68.36616700000002,
+        "p95Ms": 68.36616700000002,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 31,
+        "approvalWaitMs": 0.14516700000001492,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "members.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 61.42008299999998,
+        "p95Ms": 61.42008299999998,
+        "requestReferenceTokens": 175,
+        "responseReferenceTokens": 34,
+        "approvalWaitMs": 0.25741699999997536,
+        "error": null
+      }
+    },
+    {
+      "operation": "members_edit",
+      "classic": {
+        "caseId": "members.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 19.548500000000104,
+        "p95Ms": 19.548500000000104,
+        "requestReferenceTokens": 41,
+        "responseReferenceTokens": 561,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "members.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 18.088709000000108,
+        "p95Ms": 18.088709000000108,
+        "requestReferenceTokens": 190,
+        "responseReferenceTokens": 80,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "members_read",
+      "classic": {
+        "caseId": "members.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.746208000000024,
+        "p95Ms": 9.86437500000011,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 559,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "members.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 12.321416999999883,
+        "p95Ms": 13.635250000000042,
+        "requestReferenceTokens": 175,
+        "responseReferenceTokens": 78,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "newsletters_add",
+      "classic": {
+        "caseId": "newsletters.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 12.521041999999966,
+        "p95Ms": 12.521041999999966,
+        "requestReferenceTokens": 50,
+        "responseReferenceTokens": 497,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "newsletters.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 15.160458000000062,
+        "p95Ms": 15.160458000000062,
+        "requestReferenceTokens": 199,
+        "responseReferenceTokens": 83,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "newsletters_browse",
+      "classic": {
+        "caseId": "newsletters.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 6.603041999999959,
+        "p95Ms": 8.061124999999947,
+        "requestReferenceTokens": 33,
+        "responseReferenceTokens": 503,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "newsletters.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 9.530791000000136,
+        "p95Ms": 10.466959000000088,
+        "requestReferenceTokens": 183,
+        "responseReferenceTokens": 84,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "newsletters_delete",
+      "classic": {
+        "caseId": "newsletters.delete",
+        "status": "FAIL",
+        "samples": 1,
+        "medianMs": 32.525375,
+        "p95Ms": 32.525375,
+        "requestReferenceTokens": 26,
+        "responseReferenceTokens": 28,
+        "approvalWaitMs": 0.11704200000002629,
+        "error": "Request could not be served, the endpoint was not found."
+      },
+      "codemode": {
+        "caseId": "newsletters.delete",
+        "status": "FAIL",
+        "samples": 1,
+        "medianMs": 26.511708,
+        "p95Ms": 26.511708,
+        "requestReferenceTokens": 177,
+        "responseReferenceTokens": 28,
+        "approvalWaitMs": 0.31116700000001174,
+        "error": "Request could not be served, the endpoint was not found."
+      }
+    },
+    {
+      "operation": "newsletters_edit",
+      "classic": {
+        "caseId": "newsletters.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 8.97804199999996,
+        "p95Ms": 8.97804199999996,
+        "requestReferenceTokens": 42,
+        "responseReferenceTokens": 499,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "newsletters.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 13.071541000000025,
+        "p95Ms": 13.071541000000025,
+        "requestReferenceTokens": 192,
+        "responseReferenceTokens": 85,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "newsletters_read",
+      "classic": {
+        "caseId": "newsletters.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 6.052500000000009,
+        "p95Ms": 6.529749999999922,
+        "requestReferenceTokens": 26,
+        "responseReferenceTokens": 497,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "newsletters.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 9.081957999999986,
+        "p95Ms": 10.025583000000097,
+        "requestReferenceTokens": 177,
+        "responseReferenceTokens": 83,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "offers_add",
+      "classic": {
+        "caseId": "offers.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.5779999999999745,
+        "p95Ms": 2.5779999999999745,
+        "requestReferenceTokens": 73,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      },
+      "codemode": {
+        "caseId": "offers.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.888208999999961,
+        "p95Ms": 4.888208999999961,
+        "requestReferenceTokens": 216,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      }
+    },
+    {
+      "operation": "offers_browse",
+      "classic": {
+        "caseId": "offers.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.2636250000000473,
+        "p95Ms": 2.2636250000000473,
+        "requestReferenceTokens": 13,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      },
+      "codemode": {
+        "caseId": "offers.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.829708999999866,
+        "p95Ms": 4.829708999999866,
+        "requestReferenceTokens": 158,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      }
+    },
+    {
+      "operation": "offers_delete",
+      "classic": {
+        "caseId": "offers.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.572958000000199,
+        "p95Ms": 8.572958000000199,
+        "requestReferenceTokens": 24,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0011669999998957792,
+        "error": "Deletion blocked: confirmation was not granted."
+      },
+      "codemode": {
+        "caseId": "offers.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.318874999999935,
+        "p95Ms": 8.318874999999935,
+        "requestReferenceTokens": 169,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0011670000001231529,
+        "error": "Deletion blocked: confirmation was not granted."
+      }
+    },
+    {
+      "operation": "offers_edit",
+      "classic": {
+        "caseId": "offers.edit",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.7574580000000424,
+        "p95Ms": 2.7574580000000424,
+        "requestReferenceTokens": 40,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'edit')"
+      },
+      "codemode": {
+        "caseId": "offers.edit",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.8854160000000775,
+        "p95Ms": 4.8854160000000775,
+        "requestReferenceTokens": 184,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'edit')"
+      }
+    },
+    {
+      "operation": "offers_read",
+      "classic": {
+        "caseId": "offers.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.509999999999991,
+        "p95Ms": 2.509999999999991,
+        "requestReferenceTokens": 24,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      },
+      "codemode": {
+        "caseId": "offers.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 5.342499999999973,
+        "p95Ms": 5.342499999999973,
+        "requestReferenceTokens": 169,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      }
+    },
+    {
+      "operation": "pages_add",
+      "classic": {
+        "caseId": "pages.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 38.608999999999924,
+        "p95Ms": 38.608999999999924,
+        "requestReferenceTokens": 91,
+        "responseReferenceTokens": 2836,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "pages.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 50.95920899999999,
+        "p95Ms": 50.95920899999999,
+        "requestReferenceTokens": 250,
+        "responseReferenceTokens": 134,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "pages_browse",
+      "classic": {
+        "caseId": "pages.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.77816699999994,
+        "p95Ms": 11.8475830000001,
+        "requestReferenceTokens": 29,
+        "responseReferenceTokens": 2842,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "pages.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 13.016917000000035,
+        "p95Ms": 14.298583000000008,
+        "requestReferenceTokens": 186,
+        "responseReferenceTokens": 136,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "pages_delete",
+      "classic": {
+        "caseId": "pages.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 62.250292,
+        "p95Ms": 62.250292,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 31,
+        "approvalWaitMs": 0.16358299999996007,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "pages.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 66.69549999999998,
+        "p95Ms": 66.69549999999998,
+        "requestReferenceTokens": 183,
+        "responseReferenceTokens": 34,
+        "approvalWaitMs": 0.2161249999999768,
+        "error": null
+      }
+    },
+    {
+      "operation": "pages_edit",
+      "classic": {
+        "caseId": "pages.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 26.378667000000064,
+        "p95Ms": 26.378667000000064,
+        "requestReferenceTokens": 60,
+        "responseReferenceTokens": 2837,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "pages.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 23.813083000000006,
+        "p95Ms": 23.813083000000006,
+        "requestReferenceTokens": 217,
+        "responseReferenceTokens": 135,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "pages_read",
+      "classic": {
+        "caseId": "pages.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.320542000000046,
+        "p95Ms": 10.404541999999992,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 2836,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "pages.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 12.602250000000026,
+        "p95Ms": 13.630750000000035,
+        "requestReferenceTokens": 183,
+        "responseReferenceTokens": 134,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "posts_add",
+      "classic": {
+        "caseId": "posts.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 33.948083,
+        "p95Ms": 33.948083,
+        "requestReferenceTokens": 91,
+        "responseReferenceTokens": 2852,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "posts.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 39.99254099999996,
+        "p95Ms": 39.99254099999996,
+        "requestReferenceTokens": 254,
+        "responseReferenceTokens": 142,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "posts_browse",
+      "classic": {
+        "caseId": "posts.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 9.78820799999994,
+        "p95Ms": 12.00491599999998,
+        "requestReferenceTokens": 29,
+        "responseReferenceTokens": 2858,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "posts.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 13.758459000000016,
+        "p95Ms": 18.78808300000003,
+        "requestReferenceTokens": 190,
+        "responseReferenceTokens": 144,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "posts_delete",
+      "classic": {
+        "caseId": "posts.delete-confirmation",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 87111.189417,
+        "p95Ms": 87111.189417,
+        "requestReferenceTokens": 26,
+        "responseReferenceTokens": 32,
+        "approvalWaitMs": 87071.98095900001,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "posts.delete-confirmation",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 41.35179199999999,
+        "p95Ms": 41.35179199999999,
+        "requestReferenceTokens": 189,
+        "responseReferenceTokens": 36,
+        "approvalWaitMs": 0.3076660000000402,
+        "error": null
+      }
+    },
+    {
+      "operation": "posts_edit",
+      "classic": {
+        "caseId": "posts.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 24.91829199999995,
+        "p95Ms": 24.91829199999995,
+        "requestReferenceTokens": 61,
+        "responseReferenceTokens": 2853,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "posts.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 25.697207999999932,
+        "p95Ms": 25.697207999999932,
+        "requestReferenceTokens": 223,
+        "responseReferenceTokens": 143,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "posts_read",
+      "classic": {
+        "caseId": "posts.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 10.882916000000023,
+        "p95Ms": 19.526250000000005,
+        "requestReferenceTokens": 26,
+        "responseReferenceTokens": 2852,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "posts.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 12.831708000000049,
+        "p95Ms": 13.640792000000033,
+        "requestReferenceTokens": 189,
+        "responseReferenceTokens": 142,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "roles_browse",
+      "classic": {
+        "caseId": "roles.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.0184160000001157,
+        "p95Ms": 2.0184160000001157,
+        "requestReferenceTokens": 13,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      },
+      "codemode": {
+        "caseId": "roles.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 5.129959000000099,
+        "p95Ms": 5.129959000000099,
+        "requestReferenceTokens": 154,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      }
+    },
+    {
+      "operation": "roles_read",
+      "classic": {
+        "caseId": "roles.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.551958999999897,
+        "p95Ms": 2.551958999999897,
+        "requestReferenceTokens": 12,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      },
+      "codemode": {
+        "caseId": "roles.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 6.254000000000133,
+        "p95Ms": 6.254000000000133,
+        "requestReferenceTokens": 154,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      }
+    },
+    {
+      "operation": "tags_add",
+      "classic": {
+        "caseId": "tags.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 28.411541,
+        "p95Ms": 28.411541,
+        "requestReferenceTokens": 42,
+        "responseReferenceTokens": 269,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "tags.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 50.47249999999997,
+        "p95Ms": 50.47249999999997,
+        "requestReferenceTokens": 186,
+        "responseReferenceTokens": 62,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "tags_browse",
+      "classic": {
+        "caseId": "tags.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.193667000000005,
+        "p95Ms": 8.98316699999998,
+        "requestReferenceTokens": 28,
+        "responseReferenceTokens": 275,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "tags.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 13.83458300000001,
+        "p95Ms": 18.275459000000012,
+        "requestReferenceTokens": 172,
+        "responseReferenceTokens": 63,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "tags_delete",
+      "classic": {
+        "caseId": "tags.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 50.50725,
+        "p95Ms": 50.50725,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 31,
+        "approvalWaitMs": 0.28120899999998983,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "tags.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 47.501333999999986,
+        "p95Ms": 47.501333999999986,
+        "requestReferenceTokens": 171,
+        "responseReferenceTokens": 35,
+        "approvalWaitMs": 0.22658300000000509,
+        "error": null
+      }
+    },
+    {
+      "operation": "tags_edit",
+      "classic": {
+        "caseId": "tags.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 12.486582999999996,
+        "p95Ms": 12.486582999999996,
+        "requestReferenceTokens": 32,
+        "responseReferenceTokens": 270,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "tags.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 13.734417000000008,
+        "p95Ms": 13.734417000000008,
+        "requestReferenceTokens": 178,
+        "responseReferenceTokens": 63,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "tags_read",
+      "classic": {
+        "caseId": "tags.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 6.756000000000029,
+        "p95Ms": 8.424583999999982,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 269,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "tags.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 13.079875000000015,
+        "p95Ms": 15.53283300000004,
+        "requestReferenceTokens": 171,
+        "responseReferenceTokens": 62,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "tiers_add",
+      "classic": {
+        "caseId": "tiers.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.6079999999999472,
+        "p95Ms": 2.6079999999999472,
+        "requestReferenceTokens": 42,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      },
+      "codemode": {
+        "caseId": "tiers.add",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 5.589584000000059,
+        "p95Ms": 5.589584000000059,
+        "requestReferenceTokens": 182,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'add')"
+      }
+    },
+    {
+      "operation": "tiers_browse",
+      "classic": {
+        "caseId": "tiers.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.702792000000045,
+        "p95Ms": 2.702792000000045,
+        "requestReferenceTokens": 14,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      },
+      "codemode": {
+        "caseId": "tiers.browse",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.955582999999933,
+        "p95Ms": 4.955582999999933,
+        "requestReferenceTokens": 155,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'browse')"
+      }
+    },
+    {
+      "operation": "tiers_delete",
+      "classic": {
+        "caseId": "tiers.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.933166999999912,
+        "p95Ms": 8.933166999999912,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0015830000002097222,
+        "error": "Deletion blocked: confirmation was not granted."
+      },
+      "codemode": {
+        "caseId": "tiers.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 8.420666999999867,
+        "p95Ms": 8.420666999999867,
+        "requestReferenceTokens": 166,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0011660000000119908,
+        "error": "Deletion blocked: confirmation was not granted."
+      }
+    },
+    {
+      "operation": "tiers_edit",
+      "classic": {
+        "caseId": "tiers.edit",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.7922909999999774,
+        "p95Ms": 2.7922909999999774,
+        "requestReferenceTokens": 41,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'edit')"
+      },
+      "codemode": {
+        "caseId": "tiers.edit",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.832625000000007,
+        "p95Ms": 4.832625000000007,
+        "requestReferenceTokens": 181,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'edit')"
+      }
+    },
+    {
+      "operation": "tiers_read",
+      "classic": {
+        "caseId": "tiers.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 2.3414170000000922,
+        "p95Ms": 2.3414170000000922,
+        "requestReferenceTokens": 25,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      },
+      "codemode": {
+        "caseId": "tiers.read",
+        "status": "UNSUPPORTED",
+        "samples": 1,
+        "medianMs": 4.79583300000013,
+        "p95Ms": 4.79583300000013,
+        "requestReferenceTokens": 166,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "Cannot read properties of undefined (reading 'read')"
+      }
+    },
+    {
+      "operation": "users_browse",
+      "classic": {
+        "caseId": "users.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 6.990000000000009,
+        "p95Ms": 8.820249999999987,
+        "requestReferenceTokens": 13,
+        "responseReferenceTokens": 533,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "users.browse",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 9.320709000000079,
+        "p95Ms": 10.754417000000103,
+        "requestReferenceTokens": 152,
+        "responseReferenceTokens": 35,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "users_delete",
+      "classic": {
+        "caseId": "users.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 12.025707999999895,
+        "p95Ms": 12.025707999999895,
+        "requestReferenceTokens": 24,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0014999999998508429,
+        "error": "Deletion blocked: confirmation was not granted."
+      },
+      "codemode": {
+        "caseId": "users.delete-probe",
+        "status": "BLOCKED",
+        "samples": 1,
+        "medianMs": 13.280332999999928,
+        "p95Ms": 13.280332999999928,
+        "requestReferenceTokens": 163,
+        "responseReferenceTokens": 25,
+        "approvalWaitMs": 0.0015829999999823485,
+        "error": "Deletion blocked: confirmation was not granted."
+      }
+    },
+    {
+      "operation": "users_edit",
+      "classic": {
+        "caseId": "users.edit-probe",
+        "status": "UNSUPPORTED_OR_FORBIDDEN",
+        "samples": 1,
+        "medianMs": 5.7020840000000135,
+        "p95Ms": 5.7020840000000135,
+        "requestReferenceTokens": 38,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "API tokens do not have permission to access this endpoint"
+      },
+      "codemode": {
+        "caseId": "users.edit-probe",
+        "status": "UNSUPPORTED_OR_FORBIDDEN",
+        "samples": 1,
+        "medianMs": 8.283584000000019,
+        "p95Ms": 8.283584000000019,
+        "requestReferenceTokens": 176,
+        "responseReferenceTokens": 26,
+        "approvalWaitMs": 0,
+        "error": "API tokens do not have permission to access this endpoint"
+      }
+    },
+    {
+      "operation": "users_read",
+      "classic": {
+        "caseId": "users.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 6.8081670000001395,
+        "p95Ms": 7.068250000000035,
+        "requestReferenceTokens": 29,
+        "responseReferenceTokens": 527,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "users.read",
+        "status": "PASS",
+        "samples": 5,
+        "medianMs": 8.62066700000014,
+        "p95Ms": 9.682667000000038,
+        "requestReferenceTokens": 169,
+        "responseReferenceTokens": 34,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "webhooks_add",
+      "classic": {
+        "caseId": "webhooks.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 15.867707999999993,
+        "p95Ms": 15.867707999999993,
+        "requestReferenceTokens": 43,
+        "responseReferenceTokens": 198,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "webhooks.add",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 12.277458999999908,
+        "p95Ms": 12.277458999999908,
+        "requestReferenceTokens": 189,
+        "responseReferenceTokens": 63,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    },
+    {
+      "operation": "webhooks_delete",
+      "classic": {
+        "caseId": "webhooks.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 47.29254100000003,
+        "p95Ms": 47.29254100000003,
+        "requestReferenceTokens": 27,
+        "responseReferenceTokens": 33,
+        "approvalWaitMs": 0.10304200000001629,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "webhooks.delete",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 53.68299999999999,
+        "p95Ms": 53.68299999999999,
+        "requestReferenceTokens": 173,
+        "responseReferenceTokens": 36,
+        "approvalWaitMs": 0.1849589999999921,
+        "error": null
+      }
+    },
+    {
+      "operation": "webhooks_edit",
+      "classic": {
+        "caseId": "webhooks.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 18.81874999999991,
+        "p95Ms": 18.81874999999991,
+        "requestReferenceTokens": 45,
+        "responseReferenceTokens": 201,
+        "approvalWaitMs": 0,
+        "error": null
+      },
+      "codemode": {
+        "caseId": "webhooks.edit",
+        "status": "PASS",
+        "samples": 1,
+        "medianMs": 12.24129199999993,
+        "p95Ms": 12.24129199999993,
+        "requestReferenceTokens": 190,
+        "responseReferenceTokens": 65,
+        "approvalWaitMs": 0,
+        "error": null
+      }
+    }
+  ],
+  "rawCaseRowCounts": {
+    "classic": 74,
+    "codemode": 66
+  },
+  "approvalEvents": {
+    "classic": [
+      {
+        "operation": "users_delete",
+        "entityId": "03b59480566766d8d74130b3",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0014999999998508429
+      },
+      {
+        "operation": "tiers_delete",
+        "entityId": "03b59480566766d8d74130b3",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0015830000002097222
+      },
+      {
+        "operation": "offers_delete",
+        "entityId": "03b59480566766d8d74130b3",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0011669999998957792
+      },
+      {
+        "operation": "invites_delete",
+        "entityId": "03b59480566766d8d74130b3",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0012080000001333246
+      },
+      {
+        "operation": "posts_delete",
+        "entityId": "6b17389e17ea0f00012aeb6a",
+        "action": "accept",
+        "source": "user-form-bridge",
+        "waitMs": 87071.98095900001
+      },
+      {
+        "operation": "pages_delete",
+        "entityId": "6b17389e17ea0f00012aeb70",
+        "action": "cancel",
+        "source": "confirmation-timeout",
+        "waitMs": 105090.609208
+      },
+      {
+        "operation": "tags_delete",
+        "entityId": "6b17389e17ea0f00012aeb67",
+        "action": "cancel",
+        "source": "confirmation-timeout",
+        "waitMs": 105092.39695800001
+      },
+      {
+        "operation": "members_delete",
+        "entityId": "6b17389f17ea0f00012aeb78",
+        "action": "cancel",
+        "source": "confirmation-timeout",
+        "waitMs": 105093.054542
+      },
+      {
+        "operation": "webhooks_delete",
+        "entityId": "6b17389f17ea0f00012aeb7d",
+        "action": "cancel",
+        "source": "confirmation-timeout",
+        "waitMs": 105092.896125
+      },
+      {
+        "operation": "newsletters_delete",
+        "entityId": "6b17389f17ea0f00012aeb76",
+        "action": "cancel",
+        "source": "confirmation-timeout",
+        "waitMs": 105092.62225
+      },
+      {
+        "operation": "tags_delete",
+        "entityId": "6b17389e17ea0f00012aeb67",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.28120899999998983
+      },
+      {
+        "operation": "members_delete",
+        "entityId": "6b17389f17ea0f00012aeb78",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.14516700000001492
+      },
+      {
+        "operation": "webhooks_delete",
+        "entityId": "6b17389f17ea0f00012aeb7d",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.10304200000001629
+      },
+      {
+        "operation": "pages_delete",
+        "entityId": "6b17389e17ea0f00012aeb70",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.16358299999996007
+      },
+      {
+        "operation": "newsletters_delete",
+        "entityId": "6b17389f17ea0f00012aeb76",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.11704200000002629
+      }
+    ],
+    "codemode": [
+      {
+        "operation": "users_delete",
+        "entityId": "c6ada11416abf06ed041d146",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0015829999999823485
+      },
+      {
+        "operation": "tiers_delete",
+        "entityId": "c6ada11416abf06ed041d146",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0011660000000119908
+      },
+      {
+        "operation": "offers_delete",
+        "entityId": "c6ada11416abf06ed041d146",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0011670000001231529
+      },
+      {
+        "operation": "invites_delete",
+        "entityId": "c6ada11416abf06ed041d146",
+        "action": "decline",
+        "source": "safety-rejection-not-a-human-approval",
+        "waitMs": 0.0019579999998313724
+      },
+      {
+        "operation": "posts_delete",
+        "entityId": "6b173aeb17ea0f00012aeb8a",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.3076660000000402
+      },
+      {
+        "operation": "newsletters_delete",
+        "entityId": "6b173aec17ea0f00012aeb96",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.31116700000001174
+      },
+      {
+        "operation": "tags_delete",
+        "entityId": "6b173aeb17ea0f00012aeb87",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.22658300000000509
+      },
+      {
+        "operation": "pages_delete",
+        "entityId": "6b173aec17ea0f00012aeb90",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.2161249999999768
+      },
+      {
+        "operation": "members_delete",
+        "entityId": "6b173aec17ea0f00012aeb98",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.25741699999997536
+      },
+      {
+        "operation": "webhooks_delete",
+        "entityId": "6b173aec17ea0f00012aeb9d",
+        "action": "accept",
+        "source": "user-form-exact-id-one-use-consent",
+        "waitMs": 0.1849589999999921
+      }
+    ]
+  },
+  "remainingFixtures": {
+    "classic": [
+      {
+        "resource": "newsletters",
+        "id": "6b17389f17ea0f00012aeb76",
+        "label": "mcp-http-b1a66c59b2-newsletter",
+        "deleted": false
+      }
+    ],
+    "codemode": [
+      {
+        "resource": "newsletters",
+        "id": "6b173aec17ea0f00012aeb96",
+        "label": "mcp-http-79a08b757c-newsletter",
+        "deleted": false
+      }
+    ]
+  },
+  "retainedImages": {
+    "classic": [
+      {
+        "url": "http://fluent-ui.local/content/images/2026/12/mcp-http-b1a66c59b2-valid.png",
+        "ref": "mcp-http-b1a66c59b2"
+      }
+    ],
+    "codemode": [
+      {
+        "url": "http://fluent-ui.local/content/images/2026/12/mcp-http-79a08b757c-valid.png",
+        "ref": "mcp-http-79a08b757c"
+      }
+    ]
+  },
+  "summary": {
+    "attemptedPerVariant": 48,
+    "classicHappyPathPassed": 30,
+    "codemodeHappyPathPassed": 30,
+    "outcomeDifferences": [],
+    "statusCounts": {
+      "classic": {
+        "PASS": 30,
+        "UNSUPPORTED": 12,
+        "BLOCKED": 4,
+        "FAIL": 1,
+        "UNSUPPORTED_OR_FORBIDDEN": 1
+      },
+      "codemode": {
+        "PASS": 30,
+        "UNSUPPORTED": 12,
+        "BLOCKED": 4,
+        "FAIL": 1,
+        "UNSUPPORTED_OR_FORBIDDEN": 1
+      }
+    },
+    "comparableReadOperations": [
+      "members_browse",
+      "members_read",
+      "newsletters_browse",
+      "newsletters_read",
+      "pages_browse",
+      "pages_read",
+      "posts_browse",
+      "posts_read",
+      "tags_browse",
+      "tags_read",
+      "users_browse",
+      "users_read"
+    ],
+    "totals": {
+      "classic": {
+        "nonDeleteOperations": 38,
+        "sumNonDeleteMedianMs": 436.9435840000002,
+        "exchangeReferenceTokens": 31887,
+        "catalogAndDiscoveryReferenceTokens": 12595,
+        "totalReferenceTokens": 44482
+      },
+      "codemode": {
+        "nonDeleteOperations": 38,
+        "sumNonDeleteMedianMs": 539.177212,
+        "exchangeReferenceTokens": 11715,
+        "catalogAndDiscoveryReferenceTokens": 15078,
+        "totalReferenceTokens": 26793
+      }
+    }
+  }
+}

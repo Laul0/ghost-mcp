@@ -2,14 +2,11 @@
   "serverName": "ext_GhostBlog",
   "serverUrl": "https://ghost/mcp",
   "authType": "APIKey",
-  "description": "Serveur MCP Ghost CMS - gestion des articles, tags et membres du blog.",
+  "description": "Ghost CMS Code Mode: discover operations and execute isolated JavaScript workflows.",
   "publisherName": "Laul0",
   "tools": [
-    { "name": "posts_browse", "description": "Lister et filtrer les articles du blog." },
-    { "name": "posts_add", "description": "Créer un article, en brouillon ou publié." },
-    { "name": "posts_edit", "description": "Modifier un article existant." },
-    { "name": "tags_browse", "description": "Lister les tags du blog." },
-    { "name": "members_browse", "description": "Lister les membres du blog." }
+    { "name": "ghost_search", "description": "Discover Ghost operations and their input schemas." },
+    { "name": "ghost_execute", "description": "Execute isolated JavaScript using Ghost operations; may modify, publish or delete content." }
   ],
   "remoteScopes": null,
   "externalOAuth": null,

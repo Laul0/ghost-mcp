@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-07T21:26:33.649Z",
+  "mode": "codemode",
+  "transport": "http/docker",
+  "toolCount": 2,
+  "image": "sha256:9ec38cacaef85925a3d460e107e44439f6b5650d228cc10249bf9d0b8ebbac72",
+  "fixtures": [
+    {
+      "slug": "mcp-bench-v1-alpha",
+      "title": "Benchmark Alpha",
+      "status": "draft"
+    },
+    {
+      "slug": "mcp-bench-v1-bravo",
+      "title": "Benchmark Bravo",
+      "status": "draft"
+    },
+    {
+      "slug": "mcp-bench-v1-charlie",
+      "title": "Benchmark Charlie",
+      "status": "draft"
+    },
+    {
+      "slug": "mcp-bench-v1-delta",
+      "title": "Benchmark Delta",
+      "status": "draft"
+    }
+  ],
+  "outcome": "pass",
+  "mutations": 0
+}

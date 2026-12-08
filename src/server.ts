@@ -18,18 +18,8 @@ import {
     handleBlogInfoResource
 } from './resources'; // Import resource handlers
 
-import { registerPostTools } from "./tools/posts";
-import { registerPageTools } from "./tools/pages";
-import { registerMemberTools } from "./tools/members";
-import { registerUserTools } from "./tools/users";
-import { registerTagTools } from "./tools/tags";
-import { registerTierTools } from "./tools/tiers";
-import { registerOfferTools } from "./tools/offers";
-import { registerNewsletterTools } from "./tools/newsletters";
-import { registerInviteTools } from "./tools/invites";
-import { registerRoleTools } from "./tools/roles";
-import { registerWebhookTools } from "./tools/webhooks";
-import { registerImageTools } from "./tools/images";
+import { registerClassicTools } from "./registerTools";
+import { registerCodeModeTools } from "./tools/codeMode";
 import { registerPrompts } from "./prompts";
 
 function getServerVersion(): string {
@@ -67,18 +57,14 @@ function createConfiguredServer(): McpServer {
     server.resource("post", new ResourceTemplate("post://{post_id}", { list: undefined }), handlePostResource);
     server.resource("blog-info", "blog://info", handleBlogInfoResource);
 
-    registerPostTools(server);
-    registerPageTools(server);
-    registerMemberTools(server);
-    registerUserTools(server);
-    registerTagTools(server);
-    registerTierTools(server);
-    registerOfferTools(server);
-    registerNewsletterTools(server);
-    registerInviteTools(server);
-    registerRoleTools(server);
-    registerWebhookTools(server);
-    registerImageTools(server);
+    const toolMode = process.env.MCP_TOOL_MODE ?? "classic";
+    if (toolMode === "codemode") {
+        registerCodeModeTools(server);
+    } else if (toolMode === "classic") {
+        registerClassicTools(server);
+    } else {
+        throw new Error("MCP_TOOL_MODE must be classic or codemode.");
+    }
     registerPrompts(server);
 
     return server;
