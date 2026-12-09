@@ -56,11 +56,6 @@ unchanged. No Cloudflare account or service is required.
 The sample [registration manifest](ghost-mcp-registration.json) describes Code
 Mode and must only be used with an endpoint configured for that mode.
 
-See [tests-performances.md](tests-performances.md) for the automated test grid,
-saved before/after measurements, reference-token accounting and limitations.
-Its live HTTP section records all 48 operation attempts per mode against the
-disposable LAB, including failures and blocked paths, separately from mock tests.
-
 #### Agent skill for Code Mode
 
 The portable [ghost-codemode skill](.github/skills/ghost-codemode/SKILL.md)

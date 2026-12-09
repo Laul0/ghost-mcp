@@ -93,27 +93,6 @@ This repo can be scored against Microsoft's [MCP server evaluation guidance](htt
 
 The goal is 100/100: use the report's action items to guide changes, then regenerate and review the report after each iteration. Treat the score as a quality signal, not a guarantee of compliance: semantic checks involve judgment, and some deterministic recommendations (such as fewer tools or parameters, or different tool names) can conflict with API compatibility or Ghost Admin API coverage. Document and deliberately resolve those tradeoffs rather than changing public tool names or splitting tools solely to chase the score. Keep HTTP and stdio/npx behavior covered by tests when changing shared tool schemas; the evaluation itself inspects `tools/list` and does not invoke Ghost API operations.
 
-## Benchmarking agent performance
-
-The offline unit/protocol section of the [performance test grid](tests-performances.md)
-uses synthetic Ghost responses. Use `npm run benchmark:classic` and
-`npm run benchmark:codemode` under Node 22.12+ to save protocol timings and
-reference-token counts in `benchmarks/`. These are not model generation speeds
-or actual billed token counts.
-
-The same document separately records the real local HTTP endpoint comparison.
-Use `npm run test:live -- <mode> <phase> <private-control-directory>` only against
-the confirmed disposable LAB. It creates fixtures and requires explicit human
-consent for their deletion. Preserve legacy results before switching modes;
-never auto-accept every elicitation or treat unsupported operations as passing.
-
-Use the [local VS Code benchmark](docs/benchmark.md) to compare classic MCP and
-Docker-hosted Code Mode with fixed synthetic Ghost fixtures. It covers token
-usage, latency, correctness, backend work and confirmed draft mutations. Capture
-the classic baseline before changing the server. This runtime benchmark is
-separate from the Agent 365 tool-quality evaluation above; it must never run
-mutation cases against production.
-
 ## Working with the Ghost Admin API
 
 This server is a thin MCP wrapper around [`@tryghost/admin-api`](https://ghost.org/docs/admin-api/). Understanding how the wrapper is structured makes it easier to add tools or react to upstream API changes.

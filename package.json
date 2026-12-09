@@ -15,11 +15,6 @@
         "prepare": "npm run build",
         "test": "vitest run",
         "test:transports": "node scripts/check-transports.mjs",
-        "test:docker": "node scripts/check-docker.mjs",
-        "test:live": "node scripts/test-live-http.mjs",
-        "benchmark:classic": "MCP_BENCHMARK_MODE=classic vitest run src/performance.spec.ts",
-        "benchmark:codemode": "MCP_BENCHMARK_MODE=codemode vitest run src/performance.spec.ts",
-        "benchmark:compare": "node scripts/compare-performance.mjs",
         "eval:offline": "a365 develop-mcp evaluate --server-url \"${MCP_EVAL_URL:-http://localhost:3000/}\" --output-dir \"./eval\" --eval-engine none",
         "eval:llm": "a365 develop-mcp evaluate --server-url \"${MCP_EVAL_URL:-http://localhost:3000/}\" --output-dir \"./eval\" --eval-engine auto"
     },
@@ -39,7 +34,6 @@
         "zod": "4.6.7"
     },
     "devDependencies": {
-        "js-tiktoken": "1.0.21",
         "@types/axios": "^0.9.36",
         "@types/node": "^22.14.1",
         "typescript": "^5.8.3",
