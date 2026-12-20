@@ -103,6 +103,7 @@ This server is a thin MCP wrapper around [`@tryghost/admin-api`](https://ghost.o
 - `GHOST_ADMIN_API_KEY` and `GHOST_API_VERSION` can be supplied per request (HTTP `Authorization`/`x-ghost-api-version` headers, see [`src/requestContext.ts`](src/requestContext.ts)) or fall back to server env vars.
 - `ghostApiClient` is a `Proxy` that lazily builds and caches one `GhostAdminAPI` instance per `version::key` pair, so each MCP client can use its own Ghost credentials without restarting the server.
 - Every request goes through `makeRequestWithTimeout`, which overrides the SDK's default `makeRequest` to add a bounded timeout (`REQUEST_TIMEOUT_MS`). The stock SDK uses axios with no timeout, so a slow/unreachable Ghost instance would otherwise hang a tool call indefinitely.
+- Transient connection failures on GET requests are retried once after a short jittered delay. HTTP errors and writes are never retried automatically; after a failed write, read the resource before deciding whether to repeat it.
 
 ### Adding or updating a resource
 

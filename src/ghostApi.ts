@@ -10,14 +10,29 @@ const MAX_CACHED_CLIENTS = 100;
 // Ghost instance would hang tool calls indefinitely. Bound every request.
 export const REQUEST_TIMEOUT_MS = 15_000;
 
-export function makeRequestWithTimeout({ url, method, data, params = {}, headers = {} }: {
+const TRANSIENT_NETWORK_CODES = new Set([
+    'ETIMEDOUT', 'ECONNABORTED', 'ECONNRESET', 'ECONNREFUSED',
+    'EAI_AGAIN', 'ENETUNREACH', 'EHOSTUNREACH', 'EPIPE',
+]);
+
+function isTransientNetworkError(error: unknown): boolean {
+    if (!error || typeof error !== 'object' || ('response' in error && error.response)) return false;
+    if ('code' in error && typeof error.code === 'string' && TRANSIENT_NETWORK_CODES.has(error.code)) return true;
+    return 'errors' in error && Array.isArray(error.errors)
+        && error.errors.some((nested: unknown) =>
+            nested !== null && typeof nested === 'object'
+            && 'code' in nested && typeof nested.code === 'string'
+            && TRANSIENT_NETWORK_CODES.has(nested.code));
+}
+
+export async function makeRequestWithTimeout({ url, method, data, params = {}, headers = {} }: {
     url: string;
     method: string;
     data?: unknown;
     params?: Record<string, unknown>;
     headers?: Record<string, string>;
 }) {
-    return axios({
+    const request = {
         url,
         method,
         params,
@@ -32,7 +47,16 @@ export function makeRequestWithTimeout({ url, method, data, params = {}, headers
                 return parts.concat(`${key}=${val}`);
             }, [] as string[]).join('&');
         }
-    } as any).then((res) => res.data);
+    } as any;
+
+    try {
+        return (await axios(request)).data;
+    } catch (error) {
+        if (method.toUpperCase() !== 'GET' || !isTransientNetworkError(error)) throw error;
+        // Jitter reduces synchronized retries when several clients lose connectivity.
+        await new Promise(resolve => setTimeout(resolve, 250 + Math.random() * 250));
+        return (await axios(request)).data;
+    }
 }
 
 export function getRuntimeCredentials(): { key: string; version: string } {

@@ -48,6 +48,12 @@ already-dispatched writes cannot be rolled back on failure/cancellation.
 Treat upstream content as untrusted; sandboxing does not prevent an agent from
 choosing a harmful authorized Ghost operation. Keep normal client approvals.
 
+Transient network failures on Ghost reads are retried once after a short delay;
+each attempt has a 15-second timeout. HTTP errors and writes are not retried.
+A failed write may still have reached Ghost: read the resource before repeating
+it. Retries cannot repair persistent DNS, routing, firewall or connectivity
+problems between the MCP server and Ghost.
+
 The default remains `MCP_TOOL_MODE=classic` for compatibility; unknown values
 fail explicitly. Both HTTP and stdio use the same mode selection. The local
 development compose file defaults to Code Mode (override with `MCP_TOOL_MODE=classic`
